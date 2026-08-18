@@ -1,0 +1,3 @@
+app_name = git-practice
+version = 1.0.0
+debug = false
