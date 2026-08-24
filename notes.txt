@@ -6,3 +6,5 @@ Line 3: Practice editing this file
 Line 4: Commit changes frequently
 Line 5: Experiment with git status
 Test one completed
+
+Hi this is git merge
