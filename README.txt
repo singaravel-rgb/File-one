@@ -21,3 +21,5 @@ Project structure:
 - scripts/  : Helper scripts
 - config.txt: Root config file
 - notes.txt : Project notes
+
+Git merging 

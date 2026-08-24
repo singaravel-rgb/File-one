@@ -1,6 +1,6 @@
 Project Notes
 =============
-Line 1: Initial project setup
+Line 1:  project setup
 Line 2: Add more notes here
 Line 3: Practice editing this file
 Line 4: Commit changes frequently
