@@ -8,3 +8,7 @@ Line 5: Experiment with git status
 Test one completed
 
 Hi this is git merge
+
+Git practice project.
+
+Learning Git branches and Pull Requests.

@@ -21,3 +21,9 @@ Project structure:
 - scripts/  : Helper scripts
 - config.txt: Root config file
 - notes.txt : Project notes
+
+Git practice project.
+
+Learning Git branches and Pull Requests.
+
+git merging
